@@ -32,7 +32,7 @@
 * [Лабораторная 3: Основы Linux. Сетевая подсистема linux](https://github.com/temasky/SPBSUT_KURS/wiki/%D0%9B%D0%B0%D0%B1%D0%BE%D1%80%D0%B0%D1%82%D0%BE%D1%80%D0%BD%D0%B0%D1%8F-3:-%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D1%8B-Linux.-%D0%A1%D0%B5%D1%82%D0%B5%D0%B2%D0%B0%D1%8F-%D0%BF%D0%BE%D0%B4%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0-linux)
 * [Лабораторная 4: Основы Linux. Виртуальный коммутатор Linux Bridge](https://github.com/temasky/SPBSUT_KURS/wiki/%D0%9B%D0%B0%D0%B1%D0%BE%D1%80%D0%B0%D1%82%D0%BE%D1%80%D0%BD%D0%B0%D1%8F-4:-%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D1%8B-Linux.-%D0%92%D0%B8%D1%80%D1%82%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-%D0%BA%D0%BE%D0%BC%D0%BC%D1%83%D1%82%D0%B0%D1%82%D0%BE%D1%80-Linux-Bridge)
 * [Лабораторная 5: Основы Linux. Виртуальный коммутатор OpenvSwitch](https://github.com/temasky/SPBSUT_KURS/wiki/%D0%9B%D0%B0%D0%B1%D0%BE%D1%80%D0%B0%D1%82%D0%BE%D1%80%D0%BD%D0%B0%D1%8F-5:-%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D1%8B-Linux.-%D0%92%D0%B8%D1%80%D1%82%D1%83%D0%B0%D0%BB%D1%8C%D0%BD%D1%8B%D0%B9-%D0%BA%D0%BE%D0%BC%D0%BC%D1%83%D1%82%D0%B0%D1%82%D0%BE%D1%80-OpenvSwitch)
-* [Лабораторная 6: Основы виртуализации в Linux. Qemu и KVM]
+* [Лабораторная 6: Основы виртуализации в Linux. Qemu и KVM](https://github.com/temasky/SPBSUT_KURS/wiki/%D0%9B%D0%B0%D0%B1%D0%BE%D1%80%D0%B0%D1%82%D0%BE%D1%80%D0%BD%D0%B0%D1%8F-6:-%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D1%8B-%D0%B2%D0%B8%D1%80%D1%82%D1%83%D0%B0%D0%BB%D0%B8%D0%B7%D0%B0%D1%86%D0%B8%D0%B8-%D0%B2-Linux.-Qemu-%D0%B8-KVM)
 * [Лабораторная 7: Основы виртуализации в Linux. Libvirt]
 * [Лабораторная 8: Основы виртуализации в Linux. Распределенные хранилища данных на базе Ceph]
 * [Лабораторная 9: Основы виртуализации в Linux. Отказоустойчивый кластер на базе Corosync/Pacemaker]
