@@ -28,4 +28,12 @@
   * [Часть 23: Установка и настройка кластера на Corosync и Pacemaker.](https://github.com/github2wiki/SPBSUT_KURS/wiki/%D0%A7%D0%B0%D1%81%D1%82%D1%8C-23:-%D0%A3%D1%81%D1%82%D0%B0%D0%BD%D0%BE%D0%B2%D0%BA%D0%B0-%D0%B8-%D0%BD%D0%B0%D1%81%D1%82%D1%80%D0%BE%D0%B9%D0%BA%D0%B0-%D0%BA%D0%BB%D0%B0%D1%81%D1%82%D0%B5%D1%80%D0%B0-%D0%BD%D0%B0-Corosync-%D0%B8-Pacemaker.)
 ## Лабораторные работы
 * [Лабораторная 1: Основы Linux. Файловая структура и сетевая подсистема](https://github.com/github2wiki/SPBSUT_KURS/wiki/%D0%9B%D0%B0%D0%B1%D0%BE%D1%80%D0%B0%D1%82%D0%BE%D1%80%D0%BD%D0%B0%D1%8F-1:-%D0%9E%D1%81%D0%BD%D0%BE%D0%B2%D1%8B-Linux.-%D0%A4%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D0%B0%D1%8F-%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80%D0%B0-%D0%B8-%D1%81%D0%B5%D1%82%D0%B5%D0%B2%D0%B0%D1%8F-%D0%BF%D0%BE%D0%B4%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B0)
-* [Лабораторная 2: Основы Linux. Дисковая подсистема CentOS 7](https://github.com/github2wiki/SPBSUT_KURS/wiki/%D0%9B%D0%B0%D0%B1%D0%BE%D1%80%D0%B0%D1%82%D0%BE%D1%80%D0%BD%D0%B0%D1%8F-2:-%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-%D1%81-%D0%B4%D0%B8%D1%81%D0%BA%D0%BE%D0%B2%D0%BE%D0%B9-%D0%BF%D0%BE%D0%B4%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%BE%D0%B9-CentOS.-%D0%9E%D1%82%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B2-%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B5,-%D0%BC%D0%BE%D0%BD%D0%B8%D1%82%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5,-%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D1%84%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D0%BE%D0%B9-%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D1%8B,-LVM.)
+* [Лабораторная 2: Основы Linux. Дисковая подсистема linux](https://github.com/github2wiki/SPBSUT_KURS/wiki/%D0%9B%D0%B0%D0%B1%D0%BE%D1%80%D0%B0%D1%82%D0%BE%D1%80%D0%BD%D0%B0%D1%8F-2:-%D0%A0%D0%B0%D0%B1%D0%BE%D1%82%D0%B0-%D1%81-%D0%B4%D0%B8%D1%81%D0%BA%D0%BE%D0%B2%D0%BE%D0%B9-%D0%BF%D0%BE%D0%B4%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%BE%D0%B9-CentOS.-%D0%9E%D1%82%D0%BE%D0%B1%D1%80%D0%B0%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5-%D0%B2-%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D0%B5,-%D0%BC%D0%BE%D0%BD%D0%B8%D1%82%D1%80%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D0%B5,-%D1%81%D0%BE%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5-%D1%84%D0%B0%D0%B9%D0%BB%D0%BE%D0%B2%D0%BE%D0%B9-%D1%81%D0%B8%D1%81%D1%82%D0%B5%D0%BC%D1%8B,-LVM.)
+* [Лабораторная 3: Основы Linux. Сетевая подсистема linux]
+* [Лабораторная 4: Основы Linux. Виртуальный коммутатор Linux Bridge]
+* [Лабораторная 5: Основы Linux. Виртуальный коммутатор OpenvSwitch]
+* [Лабораторная 6: Основы виртуализации в Linux. Qemu и KVM]
+* [Лабораторная 7: Основы виртуализации в Linux. Libvirt]
+* [Лабораторная 8: Основы виртуализации в Linux. Распределенные хранилища данных на базе Ceph]
+* [Лабораторная 9: Основы виртуализации в Linux. Отказоустойчивый кластер на базе Corosync/Pacemaker]
+
